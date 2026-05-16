@@ -10,9 +10,9 @@ Fitness and nutrition conversations have increasingly moved to social media, whe
 
 ---
 
-## Project Objective
+## Research Question
 
-**Research Question:** What are the common topics of online discussions about nutrition and fitness on Reddit?
+ What are the common topics of online discussions about nutrition and fitness on Reddit?
 
 ---
 
@@ -81,6 +81,3 @@ Word cloud and importance score histograms confirmed that at size 5, more words 
 
 ---
 
-## Author
-
-Ishwari Sandeep Dawkhar — SP25-639-SMM (Spring 2025)
